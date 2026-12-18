@@ -25,7 +25,7 @@ This project has been recently updated to fix several critical issues:
 - Java 17 or higher
 - Maven 3.6+
 - Docker & Docker Compose
-- MySQL (for local development) or PostgreSQL (for Docker deployment)
+- MySQL (for local development) & PostgreSQL (for Docker deployment)
 
 ## 🚀 Quick Start
 
